@@ -45,10 +45,15 @@ export function useFileParsing({
 
   useEffect(() => {
     const loadFile = async () => {
+      if (fileId === undefined) {
+        onNavigateAway();
+        return;
+      }
+
       const db = await getDB();
       const file = await db.getOne<FileRecord>(
         "SELECT * FROM files WHERE id = ?",
-        [fileId!],
+        [fileId],
       );
       if (!file) {
         onNavigateAway();

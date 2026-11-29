@@ -18,13 +18,14 @@ export function InspectorPanel({ segment, onConfirm }: InspectorPanelProps) {
     );
   }
 
+  const { translationMemorySuggestion, translationMemoryScore } = segment;
   const hasFuzzyMatch =
-    segment.translationMemorySuggestion &&
-    segment.translationMemoryScore &&
+    translationMemorySuggestion &&
+    translationMemoryScore &&
     segment.origin !== "user";
 
   const hasAppliedTm =
-    segment.origin === "translationMemory" && segment.translationMemoryScore;
+    segment.origin === "translationMemory" && translationMemoryScore;
 
   const isConfirmed = segment.origin === "user";
   const isAi = segment.origin === "ai";
@@ -39,16 +40,14 @@ export function InspectorPanel({ segment, onConfirm }: InspectorPanelProps) {
               {t("inspector.translationMemory")}
             </span>
             <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300">
-              {Math.round(segment.translationMemoryScore!)}%
+              {Math.round(translationMemoryScore)}%
             </span>
           </div>
           <p className="text-xs text-grey-8 dark:text-grey-6 mb-2">
-            {segment.translationMemorySuggestion}
+            {translationMemorySuggestion}
           </p>
           <Button
-            onPress={() =>
-              onConfirm(segment.id, segment.translationMemorySuggestion!)
-            }
+            onPress={() => onConfirm(segment.id, translationMemorySuggestion)}
             className="w-full px-3 py-1.5 text-xs font-medium bg-primary-5 text-white rounded-md hover:bg-primary-6 cursor-pointer transition-colors"
           >
             {t("inspector.apply")}
@@ -64,7 +63,7 @@ export function InspectorPanel({ segment, onConfirm }: InspectorPanelProps) {
               {t("inspector.translationMemory")}
             </span>
             <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded bg-green-100 text-green-700 dark:bg-green-900 dark:text-green-300">
-              {Math.round(segment.translationMemoryScore!)}%
+              {Math.round(translationMemoryScore)}%
             </span>
           </div>
           <p className="text-xs text-grey-6">{t("inspector.autoApplied")}</p>
