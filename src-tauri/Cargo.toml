@@ -4,7 +4,7 @@ version = "0.3.1"
 description = "offline.cat - local-first CAT tool"
 authors = ["mmurakaru"]
 edition = "2021"
-rust-version = "1.77"
+rust-version = "1.90"
 
 [lib]
 name = "offline_cat_lib"

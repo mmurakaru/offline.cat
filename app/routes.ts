@@ -1,12 +1,20 @@
-import { layout, prefix, type RouteConfig } from "@react-router/dev/routes";
-import { flatRoutes } from "@react-router/fs-routes";
+import {
+  index,
+  layout,
+  prefix,
+  type RouteConfig,
+  route,
+} from "@react-router/dev/routes";
 import { DEFAULT_LOCALE, LOCALES } from "./lib/locales";
 
-// Discover routes from filesystem, then duplicate them under each alternate
-// locale prefix (e.g. /ca). The lang-layout wraps all routes with hreflang tags.
-const baseRoutes = await flatRoutes({
-  ignoredRouteFiles: ["**/lang-layout.*"],
-});
+const baseRoutes = [
+  index("routes/_index.tsx", { id: "routes/_index" }),
+  route("create", "routes/create.tsx", { id: "routes/create" }),
+  route("settings", "routes/settings.tsx", { id: "routes/settings" }),
+  route("translate/:fileId", "routes/translate.$fileId.tsx", {
+    id: "routes/translate.$fileId",
+  }),
+];
 const alternatePrefixes = LOCALES.filter((l) => l !== DEFAULT_LOCALE);
 
 export default [
