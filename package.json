@@ -26,7 +26,7 @@
     "@react-router/node": "8.5.3",
     "@react-router/serve": "8.5.3",
     "@sqlite.org/sqlite-wasm": "^3.54.1-build1",
-    "@tanstack/react-hotkeys": "^0.29.4",
+    "@tanstack/react-hotkeys": "^0.29.9",
     "@tanstack/react-virtual": "^3.14.29",
     "@tauri-apps/api": "~2.12.5",
     "@tauri-apps/plugin-dialog": "^2.8.4",
