@@ -29,7 +29,7 @@
     "@tanstack/react-hotkeys": "^0.29.4",
     "@tanstack/react-virtual": "^3.14.29",
     "@tauri-apps/api": "~2.13.0",
-    "@tauri-apps/plugin-dialog": "^2.8.4",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
     "@tauri-apps/plugin-process": "^2.4.0",
     "@tauri-apps/plugin-updater": "^2.14.1",
     "@tiptap/extension-placeholder": "^3.35.1",
