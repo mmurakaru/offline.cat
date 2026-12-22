@@ -115,10 +115,7 @@ export interface PageBreakBlock {
 }
 
 export type DocumentBlock =
-  | ParagraphBlock
-  | ImageBlock
-  | TableBlock
-  | PageBreakBlock;
+  ParagraphBlock | ImageBlock | TableBlock | PageBreakBlock;
 
 export interface PageEditorModel {
   mode: "page";

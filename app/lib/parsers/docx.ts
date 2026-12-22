@@ -59,9 +59,7 @@ export interface DocxPageBreakBlock {
 }
 
 export type DocxNonTextBlock =
-  | DocxImageBlock
-  | DocxTableBlock
-  | DocxPageBreakBlock;
+  DocxImageBlock | DocxTableBlock | DocxPageBreakBlock;
 
 export type DocxBlock = DocxParagraphLayout | DocxNonTextBlock;
 
