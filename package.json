@@ -25,7 +25,7 @@
   "dependencies": {
     "@react-router/node": "8.5.3",
     "@react-router/serve": "8.5.3",
-    "@sqlite.org/sqlite-wasm": "^3.54.1-build1",
+    "@sqlite.org/sqlite-wasm": "^3.55.0-build1",
     "@tanstack/react-hotkeys": "^0.29.9",
     "@tanstack/react-virtual": "^3.14.32",
     "@tauri-apps/api": "~2.13.0",

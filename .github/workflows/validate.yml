@@ -105,6 +105,9 @@ jobs:
   macos-metal:
     name: Desktop (macOS arm64 + Metal build)
     runs-on: macos-latest
+    env:
+      # llama.cpp links the runner's Homebrew OpenSSL by default, so a cached build breaks when the image updates it.
+      CMAKE_DISABLE_FIND_PACKAGE_OpenSSL: "ON"
     steps:
       - uses: actions/checkout@v7.0.1
 
