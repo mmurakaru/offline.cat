@@ -16,12 +16,7 @@ type DownloadEvent =
   | { kind: "failed"; message: string };
 
 export type DownloadPhase =
-  | "queued"
-  | "downloading"
-  | "verifying"
-  | "done"
-  | "cancelled"
-  | "failed";
+  "queued" | "downloading" | "verifying" | "done" | "cancelled" | "failed";
 
 export interface DownloadStatus {
   bytesDownloaded: number;

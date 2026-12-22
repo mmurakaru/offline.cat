@@ -1,8 +1,5 @@
 export type DownloadTarget =
-  | "macos-arm64"
-  | "macos-x64"
-  | "windows-x64"
-  | "linux-x64";
+  "macos-arm64" | "macos-x64" | "windows-x64" | "linux-x64";
 
 const RELEASE_BASE =
   "https://github.com/mmurakaru/offline.cat/releases/latest/download";
