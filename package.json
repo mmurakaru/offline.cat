@@ -40,7 +40,7 @@
     "clsx": "^2.1.1",
     "fast-xml-parser": "^5.12.1",
     "fflate": "^0.8.4",
-    "i18next": "^27.2.11",
+    "i18next": "^27.2.16",
     "isbot": "^5.2.6",
     "react": "^19.3.1",
     "react-aria-components": "^1.23.0",
@@ -68,8 +68,8 @@
     "@types/react-dom": "^19.3.0",
     "jsdom": "^31.3.0",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.4",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2"
   }
 }
